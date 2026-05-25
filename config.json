@@ -1,0 +1,8 @@
+{
+    "name": "maincontroller-service",
+    "version": "1.0.953",
+    "private": false,
+    "environment": "production",
+    "build_id": 711,
+    "allow_public_access": true
+}
